@@ -1,0 +1,25 @@
+body {
+    background-color: #2f2f2f; /* gris oscuro */
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    background-color: white;
+    padding: 10px;
+}
+
+p {
+    background-color: white;
+    padding: 10px;
+    width: 60%;
+    margin: auto;
+}
+
+img {
+    margin: 20px;
+}
+
+video {
+    margin: 20px;
+}
